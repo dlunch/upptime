@@ -1,7 +1,7 @@
 url: https://mastodon.dlun.ch
-status: up
-code: 200
-responseTime: 538
-lastUpdated: 2026-12-29T23:06:12.592Z
+status: down
+code: 502
+responseTime: 30674
+lastUpdated: 2026-12-29T23:57:00.936Z
 startTime: 2023-10-05T13:05:16.609Z
 generator: Upptime <https://github.com/upptime/upptime>
